@@ -1,0 +1,315 @@
+/* Sans Plugin Frontend Styles */
+
+.sans-calendar-container {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    direction: rtl;
+    text-align: right;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Controls */
+.sans-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding: 16px;
+    background: #f8f9fa;
+    border-radius: var(--card-radius, 8px);
+    border: 1px solid #e9ecef;
+}
+
+.sans-control-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.sans-control-group label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #495057;
+    margin: 0;
+}
+
+.sans-select {
+    padding: 8px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 14px;
+    background: white;
+    min-width: 120px;
+    transition: border-color 0.15s ease-in-out;
+}
+
+.sans-select:focus {
+    outline: none;
+    border-color: #007cba;
+    box-shadow: 0 0 0 2px rgba(0, 124, 186, 0.25);
+}
+
+/* Calendar */
+.sans-calendar {
+    background: white;
+    border-radius: var(--card-radius, 8px);
+    border: 1px solid #e9ecef;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* FullCalendar Customization */
+.fc {
+    font-family: inherit;
+}
+
+.fc-header-toolbar {
+    padding: 16px;
+    margin: 0;
+    border-bottom: 1px solid #e9ecef;
+    background: #f8f9fa;
+}
+
+.fc-toolbar-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #212529;
+}
+
+.fc-button {
+    background: #007cba;
+    border: 1px solid #007cba;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.15s ease-in-out;
+}
+
+.fc-button:hover {
+    background: #005a87;
+    border-color: #005a87;
+}
+
+.fc-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 124, 186, 0.25);
+}
+
+.fc-button-primary {
+    background: #007cba;
+    border-color: #007cba;
+}
+
+.fc-button-primary:hover {
+    background: #005a87;
+    border-color: #005a87;
+}
+
+.fc-daygrid-day {
+    border: 1px solid #e9ecef;
+}
+
+.fc-daygrid-day-number {
+    padding: 8px;
+    font-size: 14px;
+    color: #495057;
+}
+
+.fc-day-today {
+    background: rgba(0, 124, 186, 0.1);
+}
+
+.fc-day-today .fc-daygrid-day-number {
+    font-weight: 600;
+    color: #007cba;
+}
+
+/* Events */
+.fc-event {
+    border-radius: 4px;
+    border: none;
+    padding: 2px 4px;
+    margin: 1px 0;
+    font-size: var(--font-size, 14px);
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease-in-out;
+}
+
+.fc-event:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.fc-event-title {
+    font-weight: 500;
+}
+
+/* Loading States */
+.sans-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    text-align: center;
+}
+
+.sans-loading-spinner {
+    width: 32px;
+    height: 32px;
+    border: 3px solid #e9ecef;
+    border-top: 3px solid #007cba;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 16px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.sans-loading p {
+    color: #6c757d;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Empty State */
+.sans-empty-state {
+    text-align: center;
+    padding: 40px;
+    color: #6c757d;
+}
+
+.sans-empty-state p {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Error State */
+.sans-error-state {
+    text-align: center;
+    padding: 40px;
+    color: #dc3545;
+}
+
+.sans-error-state p {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sans-calendar-container {
+        padding: 12px;
+    }
+    
+    .sans-controls {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .sans-control-group {
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+    }
+    
+    .sans-control-group label {
+        min-width: 60px;
+        margin: 0;
+    }
+    
+    .sans-select {
+        flex: 1;
+        min-width: auto;
+    }
+    
+    .fc-header-toolbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .fc-toolbar-chunk {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .sans-control-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .sans-control-group label {
+        min-width: auto;
+    }
+    
+    .fc-toolbar-title {
+        font-size: 16px;
+    }
+    
+    .fc-button {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    .sans-calendar-container {
+        color: #e9ecef;
+    }
+    
+    .sans-controls {
+        background: #2d3748;
+        border-color: #4a5568;
+    }
+    
+    .sans-control-group label {
+        color: #e9ecef;
+    }
+    
+    .sans-select {
+        background: #4a5568;
+        border-color: #718096;
+        color: #e9ecef;
+    }
+    
+    .sans-calendar {
+        background: #2d3748;
+        border-color: #4a5568;
+    }
+    
+    .fc-header-toolbar {
+        background: #2d3748;
+        border-color: #4a5568;
+    }
+    
+    .fc-toolbar-title {
+        color: #e9ecef;
+    }
+    
+    .fc-daygrid-day {
+        border-color: #4a5568;
+    }
+    
+    .fc-daygrid-day-number {
+        color: #e9ecef;
+    }
+    
+    .fc-day-today {
+        background: rgba(0, 124, 186, 0.2);
+    }
+    
+    .sans-loading p,
+    .sans-empty-state p {
+        color: #a0aec0;
+    }
+}
