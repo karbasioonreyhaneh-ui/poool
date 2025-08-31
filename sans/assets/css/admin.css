@@ -1,0 +1,411 @@
+/* Sans Plugin Admin Styles */
+
+.sans-admin {
+    direction: rtl;
+    text-align: right;
+}
+
+.sans-admin h1 {
+    color: #1d2327;
+    font-size: 23px;
+    font-weight: 400;
+    margin: 0 0 1rem 0;
+    padding: 9px 0 4px 0;
+    line-height: 1.3;
+}
+
+.sans-admin h2 {
+    color: #1d2327;
+    font-size: 1.3em;
+    margin: 0 0 1rem 0;
+    padding: 0;
+    line-height: 1.4;
+}
+
+/* Tab Content */
+.tab-content {
+    margin-top: 20px;
+}
+
+/* Sessions Container */
+.sans-sessions-container {
+    background: white;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.sans-filters {
+    padding: 16px;
+    border-bottom: 1px solid #c3c4c7;
+    background: #f6f7f7;
+}
+
+.sans-filters form {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.sans-filters select {
+    min-width: 120px;
+}
+
+/* Services Container */
+.sans-services-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 20px;
+}
+
+.sans-services-list {
+    background: white;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+.sans-service-form-container {
+    background: white;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+/* Service Form */
+.sans-service-form {
+    margin-top: 16px;
+}
+
+.sans-service-form .form-table th {
+    width: 120px;
+    padding: 15px 10px 15px 0;
+}
+
+.sans-service-form .form-table td {
+    padding: 15px 10px;
+}
+
+/* Import Container */
+.sans-import-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 20px;
+}
+
+.sans-import-section {
+    background: white;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+.sans-import-section h2 {
+    margin-top: 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #c3c4c7;
+}
+
+/* Appearance Settings */
+.sans-admin .form-table th {
+    width: 200px;
+    padding: 15px 10px 15px 0;
+}
+
+.sans-admin .form-table td {
+    padding: 15px 10px;
+}
+
+.sans-admin input[type="color"] {
+    width: 60px;
+    height: 35px;
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+    padding: 0;
+}
+
+.sans-admin input[type="text"],
+.sans-admin input[type="number"],
+.sans-admin select {
+    min-width: 200px;
+}
+
+.sans-admin textarea {
+    min-width: 400px;
+    min-height: 120px;
+}
+
+/* Help Content */
+.sans-help-content {
+    background: white;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 24px;
+    margin-top: 20px;
+}
+
+.sans-help-content h2 {
+    color: #1d2327;
+    border-bottom: 1px solid #c3c4c7;
+    padding-bottom: 8px;
+    margin-top: 24px;
+    margin-bottom: 16px;
+}
+
+.sans-help-content h2:first-child {
+    margin-top: 0;
+}
+
+.sans-help-content h3 {
+    color: #1d2327;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+.sans-help-content p {
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.sans-help-content ul {
+    margin-left: 20px;
+    margin-bottom: 16px;
+}
+
+.sans-help-content li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* Toast Notifications */
+.sans-toast {
+    position: fixed;
+    top: 32px;
+    right: 20px;
+    z-index: 999999;
+    padding: 12px 16px;
+    border-radius: 4px;
+    color: white;
+    font-weight: 500;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+}
+
+.sans-toast.show {
+    transform: translateX(0);
+}
+
+.sans-toast.success {
+    background: #00a32a;
+}
+
+.sans-toast.error {
+    background: #d63638;
+}
+
+.sans-toast.info {
+    background: #007cba;
+}
+
+/* Loading States */
+.sans-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    color: #646970;
+}
+
+.sans-loading::before {
+    content: '';
+    width: 20px;
+    height: 20px;
+    border: 2px solid #c3c4c7;
+    border-top: 2px solid #007cba;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-left: 8px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Empty States */
+.sans-empty-state {
+    text-align: center;
+    padding: 40px;
+    color: #646970;
+}
+
+.sans-empty-state p {
+    margin: 0;
+    font-size: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .sans-services-container,
+    .sans-import-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .sans-filters form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .sans-filters select {
+        min-width: auto;
+    }
+    
+    .sans-admin .form-table th {
+        width: auto;
+        display: block;
+        padding-bottom: 5px;
+    }
+    
+    .sans-admin .form-table td {
+        display: block;
+        padding-top: 5px;
+    }
+    
+    .sans-admin input[type="text"],
+    .sans-admin input[type="number"],
+    .sans-admin select,
+    .sans-admin textarea {
+        min-width: auto;
+        width: 100%;
+    }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    .sans-admin {
+        color: #e9ecef;
+    }
+    
+    .sans-admin h1,
+    .sans-admin h2 {
+        color: #e9ecef;
+    }
+    
+    .sans-sessions-container,
+    .sans-services-list,
+    .sans-service-form-container,
+    .sans-import-section,
+    .sans-help-content {
+        background: #2d3748;
+        border-color: #4a5568;
+    }
+    
+    .sans-filters {
+        background: #1a202c;
+        border-color: #4a5568;
+    }
+    
+    .sans-help-content h2,
+    .sans-help-content h3 {
+        color: #e9ecef;
+        border-color: #4a5568;
+    }
+    
+    .sans-loading,
+    .sans-empty-state {
+        color: #a0aec0;
+    }
+}
+
+/* WordPress Admin Integration */
+.sans-admin .nav-tab-wrapper {
+    border-bottom: 1px solid #c3c4c7;
+    margin-bottom: 0;
+}
+
+.sans-admin .nav-tab {
+    margin-left: 0;
+    margin-right: 0.5em;
+}
+
+.sans-admin .nav-tab-active {
+    background: white;
+    border-bottom-color: white;
+}
+
+/* Form Styling */
+.sans-admin .form-table {
+    margin-top: 0;
+}
+
+.sans-admin .form-table th {
+    font-weight: 600;
+}
+
+.sans-admin .description {
+    color: #646970;
+    font-style: italic;
+    margin-top: 4px;
+}
+
+/* Button Styling */
+.sans-admin .button {
+    margin-right: 8px;
+}
+
+.sans-admin .button-primary {
+    background: #007cba;
+    border-color: #007cba;
+    color: white;
+}
+
+.sans-admin .button-primary:hover {
+    background: #005a87;
+    border-color: #005a87;
+}
+
+/* Table Styling */
+.sans-admin .wp-list-table {
+    margin-top: 0;
+}
+
+.sans-admin .wp-list-table th {
+    font-weight: 600;
+}
+
+.sans-admin .wp-list-table td,
+.sans-admin .wp-list-table th {
+    padding: 12px 10px;
+}
+
+/* Checkbox Styling */
+.sans-admin input[type="checkbox"] {
+    margin: 0 8px 0 0;
+}
+
+/* Color Picker Enhancement */
+.sans-admin .wp-picker-container {
+    display: inline-block;
+}
+
+.sans-admin .wp-picker-container .wp-color-result {
+    margin: 0 8px 0 0;
+}
+
+/* Service Color Display */
+.sans-service-color {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border-radius: 3px;
+    border: 1px solid #c3c4c7;
+    vertical-align: middle;
+    margin-left: 8px;
+}
